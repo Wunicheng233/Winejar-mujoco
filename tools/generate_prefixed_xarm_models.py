@@ -307,16 +307,8 @@ def write_xml(path: Path, root: ET.Element):
 def main():
     source_root = ET.parse(SOURCE).getroot()
     write_xml(
-        SCENE_DIR / "xarm6_left_vacuum.xml",
-        prefix_model(source_root, "left_", end_effector="vacuum", base_pos="-0.12 0.62 0.12", base_euler="0 0 -1.5708"),
-    )
-    write_xml(
         SCENE_DIR / "xarm6_right_bare.xml",
         prefix_model(source_root, "right_", end_effector="bare", base_pos="-0.12 -0.62 0.12", base_euler="0 0 1.5708"),
-    )
-    write_xml(
-        SCENE_DIR / "xarm6_right_tie_gun.xml",
-        prefix_model(source_root, "right_", end_effector="tie_gun", base_pos="-0.12 -0.62 0.12", base_euler="0 0 1.5708"),
     )
 
 

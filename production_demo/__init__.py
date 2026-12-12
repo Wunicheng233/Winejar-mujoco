@@ -1,2 +1,0 @@
-"""Production demo animation package."""
-
